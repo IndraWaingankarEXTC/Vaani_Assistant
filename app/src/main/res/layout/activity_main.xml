@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vaani"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:letterSpacing="-0.02" />
+
+        <TextView
+            android:id="@+id/tvTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hands-free assistant · v3.8.0"
+            android:textSize="13sp"
+            android:alpha="0.6"
+            android:paddingBottom="18dp" />
+
+        <!-- primary: talk and type -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="16dp">
+
+            <Button
+                android:id="@+id/btnTalk"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="Talk to Vaani"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="12dp">
+
+                <EditText
+                    android:id="@+id/etCommand"
+                    android:layout_width="0dp"
+                    android:layout_height="56dp"
+                    android:layout_weight="1"
+                    android:hint="Type a command"
+                    android:textSize="16sp"
+                    android:singleLine="true"
+                    android:imeOptions="actionSend"
+                    android:inputType="text" />
+
+                <Button
+                    android:id="@+id/btnRun"
+                    android:layout_width="wrap_content"
+                    android:layout_height="56dp"
+                    android:text="Go"
+                    android:textSize="16sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- setup -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SETUP"
+            android:textSize="12sp"
+            android:letterSpacing="0.1"
+            android:alpha="0.5"
+            android:paddingTop="24dp"
+            android:paddingBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnPermissions"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:textSize="16sp"
+            android:text="Permissions" />
+
+        <Button
+            android:id="@+id/btnAccessibility"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:textSize="16sp"
+            android:text="Screen control" />
+
+        <Button
+            android:id="@+id/btnMediaAccess"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:textSize="16sp"
+            android:text="Media access" />
+
+        <Button
+            android:id="@+id/btnOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:textSize="16sp"
+            android:text="Floating mic" />
+
+        <!-- behaviour -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BEHAVIOUR"
+            android:textSize="12sp"
+            android:letterSpacing="0.1"
+            android:alpha="0.5"
+            android:paddingTop="24dp"
+            android:paddingBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="16dp">
+
+            <LinearLayout style="@style/VaaniRow">
+                <TextView style="@style/VaaniRowLabel" android:text="Use the phone's speech screen" />
+                <SwitchCompat android:id="@+id/swSystemAsr" style="@style/VaaniRowSwitch" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/VaaniRow">
+                <TextView style="@style/VaaniRowLabel" android:text="Hands-free wake word" />
+                <SwitchCompat android:id="@+id/swHandsFree" style="@style/VaaniRowSwitch" />
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/etWakePhrase"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="Wake word"
+                android:textSize="16sp"
+                android:singleLine="true"
+                android:inputType="text" />
+
+            <LinearLayout style="@style/VaaniRow">
+                <TextView style="@style/VaaniRowLabel" android:text="Keep running" />
+                <SwitchCompat android:id="@+id/swService" style="@style/VaaniRowSwitch" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/VaaniRow">
+                <TextView style="@style/VaaniRowLabel" android:text="Floating mic bubble" />
+                <SwitchCompat android:id="@+id/swBubble" style="@style/VaaniRowSwitch" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/VaaniRow">
+                <TextView style="@style/VaaniRowLabel" android:text="Speak replies" />
+                <SwitchCompat android:id="@+id/swSpeak" style="@style/VaaniRowSwitch" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/VaaniRow">
+                <TextView style="@style/VaaniRowLabel" android:text="Reply in my language" />
+                <SwitchCompat android:id="@+id/swAutoLang" style="@style/VaaniRowSwitch" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/VaaniRow">
+                <TextView style="@style/VaaniRowLabel" android:text="Dictation punctuation" />
+                <SwitchCompat android:id="@+id/swAutoPunctuation" style="@style/VaaniRowSwitch" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/VaaniRow">
+                <TextView style="@style/VaaniRowLabel" android:text="Follow-up window" />
+                <SwitchCompat android:id="@+id/swFollowUp" style="@style/VaaniRowSwitch" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/VaaniRow">
+                <TextView style="@style/VaaniRowLabel" android:text="Confirm before ordering" />
+                <SwitchCompat android:id="@+id/swConfirmOrders" style="@style/VaaniRowSwitch" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/VaaniRow">
+                <TextView style="@style/VaaniRowLabel" android:text="Model fallback for odd phrasing" />
+                <SwitchCompat android:id="@+id/swLlm" style="@style/VaaniRowSwitch" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- more -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MORE"
+            android:textSize="12sp"
+            android:letterSpacing="0.1"
+            android:alpha="0.5"
+            android:paddingTop="24dp"
+            android:paddingBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnVoice"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:textSize="16sp"
+            android:text="Voice: Default" />
+
+        <Button
+            android:id="@+id/btnMemory"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:textSize="16sp"
+            android:text="Memory" />
+
+        <Button
+            android:id="@+id/btnClearLog"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:textSize="16sp"
+            android:text="Clear log" />
+
+        <Button
+            android:id="@+id/btnDeleteRecipes"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:textSize="16sp"
+            android:text="Delete my recipes" />
+
+        <Button
+            android:id="@+id/btnResetSettings"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:textSize="16sp"
+            android:text="Reset settings" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="LOG"
+            android:textSize="12sp"
+            android:letterSpacing="0.1"
+            android:alpha="0.5"
+            android:paddingTop="24dp"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvLog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="120dp"
+            android:textSize="12sp"
+            android:fontFamily="monospace"
+            android:background="@drawable/card_bg"
+            android:padding="12dp"
+            android:textIsSelectable="true" />
+    </LinearLayout>
+</ScrollView>
